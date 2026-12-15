@@ -46,7 +46,7 @@ header{padding-bottom:0}
     </div>
     <button id="go" type="button">Refresh</button>
   </div>
-  <p id="status">Snapshot from 15 December 2026. Press Refresh to run a new search.</p>
+  <p id="status"></p>
 </div>
 <svg class="scene" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of an east London street: terraced houses, a high street parade, trees and a train crossing a viaduct">
  <circle cx="1040" cy="58" r="34" fill="#ff8fa8" opacity=".55"/>
@@ -164,7 +164,7 @@ main{padding:28px 0 40px}
 
 <script>
 {
-const seed={updated:"2026-12-15",stories:[
+const seed=/*STORIES_START*/{updated:"2026-12-15",stories:[
  {headline:"Greens adopt Labour-era Local Plan as seven Green councillors abstain",date:"2026-12-10",area:"Waltham Forest",category:"Housing",sentiment:"positive",risk:2,reward:4,
   summary:"Waltham Forest's Green administration adopted the Local Plan Part Two, setting out 27,000 new homes by 2035, but seven Green councillors abstained and one attacked it for lacking social housing and threatening green space in Lea Bridge. The Tories are now calling it 'Labour's plan from start to finish'.",
   advice:["Welcome the decision, don't mock it: 'Glad the council has backed the plan Labour drew up, because the borough needs these homes.'","Let the split speak for itself. Quote the Green councillors' own words rather than adding commentary.","Lea Bridge is in the constituency: Calvin can offer to meet residents worried about green space and social housing, which puts him on their side without attacking anyone.","Don't let the Tories own the 'where's the change?' line. Turn it into 'the Greens are finding governing is harder than campaigning'."],
@@ -209,7 +209,7 @@ const seed={updated:"2026-12-15",stories:[
   summary:"We Own It criticised Waltham Forest MPs for not signing a letter opposing leniency on sewage rules for Thames Water. Calvin said he had raised concerns with Thames Water and backed mutualisation.",
   advice:["Sewage is natural Green ground locally. Get ahead of it with visible action on the River Roding and the Lea, not statements.","Publish a short record of what Calvin has done on Thames Water so there's something to point to when it comes up again."],
   sources:[{title:"Waltham Forest Echo",url:"https://walthamforestecho.co.uk/2026/02/27/mps-urged-to-oppose-thames-water-deal-amid-local-sewage-pollution/"}]}
-]};
+]}/*STORIES_END*/;
 
 const AREAS=[["all","Both"],["Waltham Forest","Waltham Forest"],["Redbridge","Redbridge"]];
 const RANGES=[["week","Last week",7],["month","Last month",31],["quarter","Last 3 months",92],["year","Last 12 months",365]];
@@ -272,7 +272,7 @@ function render(){
   $("list").querySelectorAll(".del").forEach(b=>b.addEventListener("click",()=>{posts=posts.filter(p=>p.pid!==b.dataset.p);put("lw-posts",posts);render()}));
 }
 let live=null;
-function status(){$("status").textContent=data===seed?(live===false?"Snapshot from 15 December 2026. Live refresh and post rating work only in the claude.ai version.":"Snapshot from 15 December 2026. Press Refresh to search this period."):"Last refreshed "+fmt(data.updated)+". Press Refresh for the latest."}
+function status(){$("status").textContent=data===seed?(live===false?"Stories from "+fmt(seed.updated)+". Live refresh and post rating work only in the claude.ai version.":"Stories from "+fmt(seed.updated)+". Press Refresh to search this period."):"Last refreshed "+fmt(data.updated)+". Press Refresh for the latest."}
 
 {const r=get("lw-range",null);if(RANGES.some(x=>x[0]===r))range=r}
 load();render();status();

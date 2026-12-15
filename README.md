@@ -6,6 +6,6 @@ Internal briefing page for the office of Calvin Bailey MP. It lists local storie
 - **Refresh** (claude.ai version only) searches local news for the selected period.
 - **Add a post** (claude.ai version only): paste a post from a Facebook group, Nextdoor or WhatsApp to have it rated. Pasted posts are saved in that browser only. Remove residents' names first.
 
-Opened outside claude.ai, the page shows its built-in snapshot (15 Dec 2026).
+Opened outside claude.ai, the page shows the stories saved in the file, which a scheduled task refreshes each weekday morning.
 
 Not an official Labour Party publication. Keep party-political work off parliamentary resources.
