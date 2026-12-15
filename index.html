@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Leyton and Wanstead local radar</title>
-<meta name="claude:search" content="An internal local-politics briefing page for Leyton and Wanstead, listing local news stories from Waltham Forest and Redbridge with risk and reward scores and comms advice for the local MP's office. Filters by borough, period and highest risk or reward, refreshes with a web search, and lets you paste in social media posts to be rated. Red and white Labour-colour layout, like a press-office grid or media monitoring brief.">
+<meta name="claude:search" content="An illustrated internal local-politics briefing page for Leyton and Wanstead, listing local news stories from Waltham Forest and Redbridge with risk and reward scores and comms advice for the local MP's office. Filters by borough, period and highest risk or reward, refreshes with a web search, and lets you paste in social media posts to be rated. Red and white Labour-colour layout, like a press-office grid or media monitoring brief.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
@@ -25,6 +25,8 @@ header{background:var(--red);color:#fff;padding:36px 0 26px}
 .kick{font-weight:600;font-size:15px;margin:0 0 6px;opacity:.92}
 h1{font-size:clamp(34px,6vw,54px);line-height:1.02;margin:0;font-weight:800;letter-spacing:-.01em}
 .sub{margin:8px 0 0;font-size:17px;opacity:.95;max-width:60ch}
+header{padding-bottom:0}
+.scene{display:block;width:100%;height:auto;margin-top:18px}
 #go{background:#fff;color:var(--red);border:0;border-radius:999px;padding:0 24px;min-height:46px;font-weight:800}
 #go:disabled{opacity:.7;cursor:wait}
 #status{margin:14px 0 0;font-size:15px;opacity:.95;min-height:1.5em}
@@ -45,7 +47,45 @@ h1{font-size:clamp(34px,6vw,54px);line-height:1.02;margin:0;font-weight:800;lett
     <button id="go" type="button">Refresh</button>
   </div>
   <p id="status">Snapshot from 15 December 2026. Press Refresh to run a new search.</p>
-</div></header>
+</div>
+<svg class="scene" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of an east London street: terraced houses, a high street parade, trees and a train crossing a viaduct">
+ <circle cx="1040" cy="58" r="34" fill="#ff8fa8" opacity=".55"/>
+ <g fill="#c4002f"><rect x="0" y="86" width="1200" height="14"/>
+  <g fill="#b0002a">
+   <path d="M0 100h1200v18H0z"/>
+   <path d="M40 118h40v92H40zM200 118h40v92h-40zM360 118h40v92h-40zM520 118h40v92h-40zM680 118h40v92h-40zM840 118h40v92h-40zM1000 118h40v92h-40zM1160 118h40v92h-40z"/>
+  </g>
+ </g>
+ <g transform="translate(120 44)"><rect width="300" height="40" rx="10" fill="#fff"/><rect x="300" width="290" height="40" rx="10" fill="#fff"/>
+  <g fill="#e4003b"><rect x="18" y="10" width="34" height="16" rx="3"/><rect x="66" y="10" width="34" height="16" rx="3"/><rect x="114" y="10" width="34" height="16" rx="3"/><rect x="162" y="10" width="34" height="16" rx="3"/><rect x="210" y="10" width="34" height="16" rx="3"/><rect x="258" y="10" width="30" height="16" rx="3"/>
+  <rect x="318" y="10" width="34" height="16" rx="3"/><rect x="366" y="10" width="34" height="16" rx="3"/><rect x="414" y="10" width="34" height="16" rx="3"/><rect x="462" y="10" width="34" height="16" rx="3"/><rect x="510" y="10" width="34" height="16" rx="3"/><rect x="558" y="10" width="20" height="16" rx="3"/></g>
+  <rect x="0" y="30" width="590" height="4" fill="#ffd0db"/></g>
+ <g>
+  <g fill="#fff"><path d="M0 132l40-26 40 26v78H0z"/><path d="M80 132l40-26 40 26v78H80z"/><path d="M160 132l40-26 40 26v78h-80z"/><path d="M240 132l40-26 40 26v78h-80z"/></g>
+  <g fill="#ffc2d0"><rect x="14" y="140" width="22" height="22" rx="2"/><rect x="94" y="140" width="22" height="22" rx="2"/><rect x="174" y="140" width="22" height="22" rx="2"/><rect x="254" y="140" width="22" height="22" rx="2"/></g>
+  <g fill="#9e0029"><rect x="48" y="172" width="18" height="38" rx="2"/><rect x="128" y="172" width="18" height="38" rx="2"/><rect x="208" y="172" width="18" height="38" rx="2"/><rect x="288" y="172" width="18" height="38" rx="2"/></g>
+ </g>
+ <g transform="translate(330 0)">
+  <circle cx="46" cy="138" r="36" fill="#ff6f8f"/><circle cx="76" cy="152" r="26" fill="#ff8fa8"/><rect x="50" y="160" width="10" height="50" fill="#7a0020"/>
+ </g>
+ <g transform="translate(450 0)">
+  <rect x="0" y="120" width="360" height="90" fill="#fff"/>
+  <g fill="#e4003b"><path d="M0 120h90l-8 20H8z"/><path d="M180 120h90l-8 20h-74z"/></g>
+  <g fill="#ffd0db"><path d="M90 120h90l-8 20H98z"/><path d="M270 120h90l-8 20h-74z"/></g>
+  <g fill="#ffc2d0"><rect x="10" y="150" width="70" height="44" rx="3"/><rect x="100" y="150" width="70" height="44" rx="3"/><rect x="190" y="150" width="70" height="44" rx="3"/><rect x="280" y="150" width="70" height="44" rx="3"/></g>
+  <rect x="0" y="108" width="360" height="12" fill="#ffe3ea"/>
+ </g>
+ <g transform="translate(830 0)">
+  <circle cx="40" cy="134" r="40" fill="#ff8fa8"/><circle cx="84" cy="146" r="32" fill="#ff6f8f"/><circle cx="130" cy="140" r="36" fill="#ff8fa8"/>
+  <rect x="36" y="160" width="10" height="50" fill="#7a0020"/><rect x="126" y="166" width="10" height="44" fill="#7a0020"/>
+ </g>
+ <g transform="translate(990 0)" fill="#fff"><path d="M0 132l50-30 50 30v78H0z"/><path d="M100 132l50-30 50 30v78h-100z"/>
+  <g fill="#ffc2d0"><rect x="16" y="142" width="26" height="24" rx="2"/><rect x="58" y="142" width="26" height="24" rx="2"/><rect x="116" y="142" width="26" height="24" rx="2"/><rect x="158" y="142" width="26" height="24" rx="2"/></g>
+  <g fill="#9e0029"><rect x="40" y="176" width="20" height="34" rx="2"/><rect x="140" y="176" width="20" height="34" rx="2"/></g>
+ </g>
+ <rect x="0" y="206" width="1200" height="4" fill="#9e0029"/>
+</svg>
+</header>
 <div class="bar"><div class="wrap">
   <div class="grp" id="areas"><span>Area</span></div>
   <div class="grp" id="ranges"><span>Period</span></div>
@@ -65,11 +105,14 @@ h1{font-size:clamp(34px,6vw,54px);line-height:1.02;margin:0;font-weight:800;lett
 </div></section>
 
 <style>
-main{padding:22px 0 40px}
+main{padding:28px 0 40px}
 #note{color:var(--mute);font-size:15px;margin:0 0 14px}
 #list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-#list>li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px}
-.n{font-size:30px;font-weight:800;color:var(--red);line-height:1;grid-row:span 6}
+#list>li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 18px}
+.pic{grid-row:span 6;position:relative;width:84px;height:84px;border-radius:12px;background:var(--red);display:grid;place-items:center}
+.pic.risk-tile{background:var(--maroon)}
+.pic svg{width:54px;height:54px}
+.n{position:absolute;top:-8px;left:-8px;background:#fff;color:var(--red);border:2px solid var(--red);border-radius:999px;min-width:28px;height:28px;display:grid;place-items:center;font-weight:800;font-size:15px;padding:0 6px}
 #list h3{font-size:20px;line-height:1.28;margin:0;font-weight:700}
 .meta{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .tag{border-radius:999px;padding:1px 10px;font-weight:700;font-size:13px}
@@ -88,7 +131,7 @@ main{padding:22px 0 40px}
 .src{font-size:14px;margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
 .src a{color:var(--red);font-weight:600}
 .del{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:14px;padding:4px}
-@media(max-width:520px){#list>li{grid-template-columns:minmax(0,1fr)}.n{grid-row:auto;font-size:22px}}
+@media(max-width:520px){#list>li{grid-template-columns:60px minmax(0,1fr);gap:4px 12px}.pic{width:60px;height:60px;grid-row:span 2}.pic svg{width:38px;height:38px}#list>li>:not(.pic):not(h3):not(.meta){grid-column:1/-1}}
 </style>
 <main class="wrap">
   <p id="note"></p>
@@ -183,6 +226,22 @@ const since=(key,ref)=>{const r=RANGES.find(x=>x[0]===key);const d=new Date(ref+
 const get=(k,f)=>{try{return JSON.parse(localStorage.getItem(k)||"null")??f}catch(e){return f}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 
+const P='fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"';
+const ICON={
+ home:`<path ${P} d="M8 30 32 10l24 20M14 26v26h36V26M27 52V38h10v14"/>`,
+ family:`<g ${P}><circle cx="22" cy="18" r="6"/><circle cx="42" cy="18" r="6"/><circle cx="32" cy="34" r="4.5"/><path d="M10 52c0-9 5-16 12-16s9 4 10 6c1-2 3-6 10-6s12 7 12 16M24 54c0-6 4-10 8-10s8 4 8 10"/></g>`,
+ tree:`<g ${P}><path d="M32 8c-9 0-15 7-15 15-5 2-8 7-8 12 0 8 7 13 15 13h16c8 0 15-5 15-13 0-5-3-10-8-12 0-8-6-15-15-15z"/><path d="M32 30v26M32 42l-7-6M32 38l7-6"/></g>`,
+ train:`<g ${P}><rect x="14" y="8" width="36" height="38" rx="8"/><path d="M14 28h36M24 46l-6 10M40 46l6 10"/><circle cx="23" cy="37" r="2"/><circle cx="41" cy="37" r="2"/><path d="M24 16h16"/></g>`,
+ shop:`<g ${P}><path d="M8 22 13 10h38l5 12M8 22c0 4 3 7 6 7s6-3 6-7c0 4 3 7 6 7s6-3 6-7c0 4 3 7 6 7s6-3 6-7c0 4 3 7 6 7s6-3 6-7M12 29v25h40V29M26 54V40h12v14"/></g>`,
+ money:`<g ${P}><circle cx="32" cy="32" r="22"/><path d="M38 22c-1-3-3-4-6-4-5 0-7 4-7 8 0 6 2 9 0 14-1 3-3 4-4 4h17M21 33h13"/></g>`,
+ bin:`<g ${P}><path d="M12 18h40M26 18v-5h12v5M16 18l3 36h26l3-36M26 27v18M38 27v18"/></g>`,
+ water:`<g ${P}><path d="M32 8C24 20 16 28 16 38a16 16 0 0 0 32 0c0-10-8-18-16-30z"/><path d="M24 40c0 5 4 8 8 8"/></g>`,
+ chat:`<g ${P}><path d="M10 14h44v28H30l-12 10V42h-8z"/><path d="M20 24h24M20 32h16"/></g>`
+};
+const RULES=[["water",/sewage|water|river|flood/],["bin",/waste|bin|collection|services/],["family",/famil|child|school|youth|hub/],["tree",/environ|tree|park|green space|climate/],["train",/transport|station|tube|bus|step-free|cycle|road|traffic/],["shop",/high street|shop|pub|business|trader/],["money",/financ|budget|tax|cost|money|overspend/],["home",/hous|home|local plan/]];
+const match=t=>{t=(t||"").toLowerCase();const r=RULES.find(([,re])=>re.test(t));return r&&r[0]};
+const pick=x=>x.pid?"chat":match(x.category)||match(x.headline)||"chat";
+const pic=(x,i,k)=>`<div class="pic${k==="negative"?" risk-tile":""}" aria-hidden="true"><span class="n">${i+1}</span><svg viewBox="0 0 64 64">${ICON[pick(x)]}</svg></div>`;
 let area="all",range="quarter",view="all",data=seed,posts=get("lw-posts",[]);
 function load(){const s=get("lw-"+range,null);data=s&&Array.isArray(s.stories)&&s.updated>seed.updated?s:seed}
 function chips(el,list,cur,fn){el.innerHTML=el.firstElementChild.outerHTML+list.map(([k,l])=>`<button type="button" class="chip" data-k="${esc(k)}" aria-pressed="${k===cur}">${l}</button>`).join("");
@@ -202,14 +261,14 @@ function render(){
   $("note").textContent=s.length+" stories · "+(view==="risk"?"risk 3 or more, highest first · ":view==="reward"?"reward 3 or more, highest first · ":"")+"from "+fmt(from)+". Undated items always show.";
   $("list").innerHTML=s.length?s.map((x,i)=>{
    const k=S[x.sentiment]?x.sentiment:"mixed",adv=Array.isArray(x.advice)?x.advice:x.advice?[x.advice]:[];
-   return `<li><div class="n">${i+1}</div>
+   return `<li>${pic(x,i,k)}
    <h3>${esc(x.headline)}</h3>
    <div class="meta"><span class="tag t-${k}">${S[k][0]}</span>${x.area?`<span class="area">${esc(x.area)}</span>`:""}${x.category?`<span>${esc(x.category)}</span>`:""}${x.date?`<span>${fmt(x.date)}</span>`:""}</div>
    <div class="scores"><span class="sc risk">Risk ${dots(x.risk)} ${x.risk}/5</span><span class="sc rew">Reward ${dots(x.reward)} ${x.reward}/5</span></div>
    <p>${esc(x.summary)}</p>
    ${adv.length?`<div class="adv"><h4>${S[k][1]}</h4><ul>${adv.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`:""}
    <div class="src">${(x.sources||[]).map(o=>safe(o.url)?`<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title||"Source")}</a>`:`<span>${esc(o.title||"")}</span>`).join("")}${x.pid?`<button class="del" type="button" data-p="${esc(x.pid)}">Remove</button>`:""}</div></li>`}).join("")
-   :`<li><div class="n">–</div><h3>Nothing matches these filters</h3><p>Try a longer period or both boroughs, or press Refresh.</p></li>`;
+   :`<li><div class="pic" aria-hidden="true"><svg viewBox="0 0 64 64">${ICON.chat}</svg></div><h3>Nothing matches these filters</h3><p>Try a longer period or both boroughs, or press Refresh.</p></li>`;
   $("list").querySelectorAll(".del").forEach(b=>b.addEventListener("click",()=>{posts=posts.filter(p=>p.pid!==b.dataset.p);put("lw-posts",posts);render()}));
 }
 let live=null;
