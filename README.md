@@ -1,0 +1,11 @@
+# Leyton and Wanstead local radar
+
+Internal briefing page for the office of Calvin Bailey MP. It lists local stories from Waltham Forest and Redbridge, each with a risk score, a reward score (both from Labour's point of view) and comms advice.
+
+- Filter by borough, period (last week to last 12 months) and highest risk or highest reward.
+- **Refresh** (claude.ai version only) searches local news for the selected period.
+- **Add a post** (claude.ai version only): paste a post from a Facebook group, Nextdoor or WhatsApp to have it rated. Pasted posts are saved in that browser only. Remove residents' names first.
+
+Opened outside claude.ai, the page shows its built-in snapshot (15 Dec 2026).
+
+Not an official Labour Party publication. Keep party-political work off parliamentary resources.
