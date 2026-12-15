@@ -9,3 +9,13 @@ Internal briefing page for the office of Calvin Bailey MP. It lists local storie
 Opened outside claude.ai, the page shows the stories saved in the file, which a scheduled task refreshes each weekday morning.
 
 Not an official Labour Party publication. Keep party-political work off parliamentary resources.
+
+## Live version on Vercel
+
+`api/radar.js` is a small Vercel function that runs Refresh and post rating using the Anthropic API, behind an office password.
+
+1. Import this repo at vercel.com/new (no build settings needed).
+2. In the Vercel project, go to Settings → Environment Variables and add:
+   - `ANTHROPIC_API_KEY`: a key from console.anthropic.com (billed per use, separately from a Claude subscription)
+   - `RADAR_PASSWORD`: a password to share with the office
+3. Redeploy. On the Vercel address, Refresh and the post box appear and ask for the password once per browser.

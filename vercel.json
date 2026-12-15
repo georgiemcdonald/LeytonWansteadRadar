@@ -1,0 +1,3 @@
+{
+  "functions": { "api/radar.js": { "maxDuration": 300 } }
+}
